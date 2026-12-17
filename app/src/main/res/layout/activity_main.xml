@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="#0a0a0a"
+    android:gravity="center">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="🔵 BLE SPAMMER"
+        android:textSize="28sp"
+        android:textColor="#00ff88"
+        android:textStyle="bold"
+        android:fontFamily="monospace"
+        android:layout_marginBottom="8dp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="AirTag • SmartTag • Xiaomi • Google"
+        android:textSize="12sp"
+        android:textColor="#666"
+        android:fontFamily="monospace"
+        android:layout_marginBottom="40dp" />
+
+    <TextView
+        android:id="@+id/tvStatus"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="⏹ ГОТОВ К ЗАПУСКУ"
+        android:textSize="18sp"
+        android:textColor="#ff4444"
+        android:fontFamily="monospace"
+        android:layout_marginBottom="20dp" />
+
+    <TextView
+        android:id="@+id/tvCounter"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Пакетов отправлено: 0"
+        android:textSize="14sp"
+        android:textColor="#00ff88"
+        android:fontFamily="monospace"
+        android:layout_marginBottom="40dp" />
+
+    <Button
+        android:id="@+id/btnStart"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="🚀 ЗАПУСТИТЬ СПАМ"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:backgroundTint="#ff4444"
+        android:textColor="#fff"
+        android:layout_marginBottom="12dp" />
+
+    <Button
+        android:id="@+id/btnStop"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="⏹ ОСТАНОВИТЬ"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:backgroundTint="#333"
+        android:textColor="#fff" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="⚠️ Держи экран включённым. Android убивает рекламу в фоне через ~60 сек. Для настоящего 10ms интервала нужен root."
+        android:textSize="11sp"
+        android:textColor="#666"
+        android:fontFamily="monospace"
+        android:layout_marginTop="40dp"
+        android:gravity="center" />
+
+</LinearLayout>
